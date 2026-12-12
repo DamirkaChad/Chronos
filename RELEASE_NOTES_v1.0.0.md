@@ -2,6 +2,8 @@
 
 Chronos is a lightweight Windows desktop clock widget built with C++ and the native Win32 API.
 
+**Maintainer:** [DamirkaChad](https://github.com/DamirkaChad)
+
 ## Included
 
 - Local time displayed in `HH:MM` format.

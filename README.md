@@ -4,7 +4,9 @@
 
 Chronos is a small, borderless clock that displays the current local time and date on the Windows desktop. It is an early, intentionally minimal project focused on keeping the implementation simple and avoiding heavyweight UI frameworks.
 
-[Download the latest release](https://github.com/Radomir1112/Chronos/releases/latest) · [Source code](https://github.com/Radomir1112/Chronos)
+**Maintainer:** [DamirkaChad](https://github.com/DamirkaChad)
+
+[Download the latest release](https://github.com/DamirkaChad/Chronos/releases/latest) · [Source code](https://github.com/DamirkaChad/Chronos)
 
 ## Features
 
@@ -22,8 +24,8 @@ Chronos is a small, borderless clock that displays the current local time and da
 
 ## Download and run
 
-1. Open the [Releases page](https://github.com/Radomir1112/Chronos/releases).
-2. Download `Chronos.exe` from the release assets, when available.
+1. Open the [Releases page](https://github.com/DamirkaChad/Chronos/releases).
+2. Download `Chronos.exe` from the release assets.
 3. Run `Chronos.exe`.
 
 The widget can be moved by dragging it with the left mouse button. Right-click it to open the exit menu.
@@ -49,7 +51,7 @@ The widget can be moved by dragging it with the left mouse button. Right-click i
 You can clone the source with:
 
 ```bash
-git clone https://github.com/Radomir1112/Chronos.git
+git clone https://github.com/DamirkaChad/Chronos.git
 cd Chronos
 ```
 
