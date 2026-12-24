@@ -1,0 +1,12 @@
+# Chronos
+> Tiny, minimalist, native desktop clock for Windows built with C++, Win32 API, and GDI.
+
+## Key Facts
+- Memory usage: ~0.5 MB RAM observed (no Electron, no browser engine, no frameworks)
+- Platform: Windows 10 x64 (native 64-bit)
+- License: MIT
+- Author: DamirkaChad
+
+## Links
+- Repository: https://github.com/DamirkaChad/Chronos
+- Releases: https://github.com/DamirkaChad/Chronos/releases
